@@ -56,6 +56,11 @@ int orientation(pt p, pt q, pt r){
     return (val > 0) ? 1 : -1;
 }
 
+//checa se r esta a esquerda de pq
+bool ccw(pt p, pt q, pt r){
+    return orientation(p,q,r) > 0;
+}
+
 //checa se um ponto esta contido no angulo do segmento pq e pr
 bool onAngle (pt p, pt q, pt r, pt g){
     if (!orientation(p,q,r)) return false;
